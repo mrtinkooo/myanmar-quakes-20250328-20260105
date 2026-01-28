@@ -1,7 +1,7 @@
 # Burma (Myanmar) Earthquake Sequence Visualization
 ## March 28 - April 2, 2025
 
-This repository contains an interactive web-based visualization of the earthquake sequence that occurred in Burma (Myanmar) from March 28 to April 2, 2025, including the major **M7.7 earthquake near Mandalay on March 28, 2025**.
+This repository contains an interactive web-based visualization of the earthquake sequence that occurred in Burma (Myanmar) from March 28 to April 2, 2025, including the major **M7.7 earthquake near Mandalay on March 28, 2025**. The data was retrieved and compiled on January 5, 2026.
 
 ## Overview
 
@@ -30,7 +30,8 @@ Earthquake data is sourced from the USGS (United States Geological Survey) and i
 - 43 earthquakes ranging from magnitude 3.5 to 7.7
 - Locations primarily centered around Mandalay and surrounding regions
 - Depths mostly at 10 km (shallow crustal earthquakes)
-- Time period: March 28, 2025 - April 2, 2025
+- Earthquake occurrence period: March 28, 2025 - April 2, 2025
+- Data retrieved/updated: January 5, 2026 (as indicated in repository name)
 
 ## How to Use
 
